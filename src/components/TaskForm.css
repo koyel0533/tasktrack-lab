@@ -1,0 +1,73 @@
+.app_header {
+   
+    display:inline-flex;
+    align-items: center;
+    justify-content: center;
+    border-bottom: 1px solid #dcdcdc;
+}
+.app_header > form{
+    width: 40%;
+}
+.task-input
+{
+    font-size: 20px;
+    font-weight: 500;
+    background: #f9f9f9;
+    color: #000;
+    border: 1px solid #dfe3e6;
+    border-radius: 5px;
+    padding : 8px 12px;
+    margin-bottom: 15px;
+    width: 100%;
+}
+.task_form_bottom_line
+{display:flex;
+ align-items: center;
+justify-content: space-between;
+
+}
+.tag
+{
+    font-size: 14px;
+    font-weight: 500;
+    color: #000;
+    background: #e2e4e6;
+    border-radius: 5px;
+    padding: 2px 10px;
+    margin-right: 10px;
+    cursor: pointer;
+
+}
+.task_status
+{
+    font-size:16px;
+    font-weight:500;
+    height: 40px;
+    background: #f9f9f9;
+    color: #000;
+    border: 1px solid #dfe3e6;
+    border-radius: 5px;
+    padding : 0 5px;
+    margin-bottom: 15px;
+    width: 120%;
+    
+}
+
+.task_submit
+{
+    font-size:16px;
+    font-weight:500;
+    background-color: #6457f9;
+    color:#fff;
+  
+    border:none;
+    height: 40px;
+    margin-left: 10px;
+    border-radius:5px;
+    padding:3px 13px;
+    cursor:pointer;
+}
+.task-input
+{
+    color: #686868
+}

@@ -1,0 +1,16 @@
+.task_column_icon
+{
+    width: 30px;
+    margin-right: 5px;
+}
+.task.column_heading
+{
+    display: flex;
+    align-items: center ;
+}
+.task.column{
+    width: 33.33%;
+  /*  background-color: #f4f5f7;*/
+    margin: 20px;
+
+}
